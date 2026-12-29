@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10121a">
+  <meta name="description" content="izanaSISTERplay — Seu mundo. Sua campanha. Sua história.">
+  <title>izanaSISTERplay — Início</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10121a;--panel:#191c28;--line:#343a50;--text:#f2f2f8;--muted:#a7aec2;--violet:#b49aff;--mint:#76dbc5}
+    *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 0,#302545 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
+    main{width:min(920px,100%)}.brand{text-align:center;margin-bottom:34px}.mark{width:64px;height:64px;margin:0 auto 14px;border-radius:20px;background:linear-gradient(135deg,var(--violet),var(--mint));display:grid;place-items:center;color:#171321;font-size:25px;font-weight:900;box-shadow:0 12px 40px #0005}.brand h1{font-size:clamp(27px,5vw,42px);margin:0;letter-spacing:.03em}.brand p{color:var(--muted);margin:7px 0 0}.intro{text-align:center;margin:0 auto 25px}.intro h2{font-size:21px;margin:0 0 6px}.intro p{color:var(--muted);margin:0}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(160deg,#202438,#171a25);border:1px solid var(--line);border-radius:18px;padding:24px;min-height:230px;display:flex;flex-direction:column}.symbol{font-size:30px;margin-bottom:12px}.card h3{font-size:21px;margin:0 0 7px}.card p{color:var(--muted);margin:0 0 22px;flex:1}.go{display:block;text-align:center;text-decoration:none;font-weight:800;padding:12px 16px;border-radius:11px;background:var(--violet);color:#171321;transition:transform .15s,filter .15s}.go.player{background:var(--mint)}.go:hover{transform:translateY(-2px);filter:brightness(1.08)}.note{text-align:center;color:var(--muted);font-size:12px;margin-top:24px}.note strong{color:var(--text)}@media(max-width:620px){body{padding:18px}.choices{grid-template-columns:1fr}.card{min-height:205px;padding:20px}.brand{margin-bottom:28px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header class="brand">
+      <div class="mark" aria-hidden="true">IS</div>
+      <h1>izanaSISTERplay</h1>
+      <p>Seu mundo. Sua campanha. Sua história.</p>
+    </header>
+    <section class="intro" aria-labelledby="welcome">
+      <h2 id="welcome">Bem-vindo ao Izana System</h2>
+      <p>Escolha como deseja entrar no sistema.</p>
+    </section>
+    <section class="choices" aria-label="Áreas do sistema">
+      <article class="card">
+        <div class="symbol" aria-hidden="true">⚔️</div>
+        <h3>Painel do Mestre</h3>
+        <p>Gerencie sua campanha, acompanhe os participantes e organize os elementos da aventura.</p>
+        <a class="go" href="Documento_do_Mestre.html">Entrar como Mestre</a>
+      </article>
+      <article class="card">
+        <div class="symbol" aria-hidden="true">🧭</div>
+        <h3>Painel do Jogador</h3>
+        <p>Crie e consulte personagens, organize sua ficha e acompanhe sua jornada.</p>
+        <a class="go player" href="Documento_do_Jogador.html">Entrar como Jogador</a>
+      </article>
+    </section>
+    <footer class="note"><strong>izanaSISTERplay</strong> · Sistema de RPG</footer>
+  </main>
+</body>
+</html>
