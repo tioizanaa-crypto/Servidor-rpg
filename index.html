@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>O Mundo - RPG</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#11100e;
+ color:#e9dfc9;
+ font-family:Georgia,serif;
+}
+header{
+ background:#211b15;
+ border-bottom:2px solid #9c773d;
+ padding:25px 15px;
+ text-align:center;
+}
+h1{color:#d8b36b;font-size:32px;margin:5px}
+header p{color:#b9a98e}
+main{max-width:650px;margin:35px auto;padding:15px}
+h2{color:#d8b36b;text-align:center}
+.card{
+ background:#211d18;
+ border:1px solid #765b35;
+ border-radius:12px;
+ padding:22px;
+ margin:18px 0;
+ text-align:center;
+}
+button{
+ width:100%;
+ padding:16px;
+ margin-top:12px;
+ border:1px solid #b38b4c;
+ border-radius:8px;
+ background:#49351e;
+ color:#fff0d1;
+ font-size:17px;
+ cursor:pointer;
+}
+button:hover{background:#70502a}
+footer{text-align:center;color:#8d806c;padding:30px}
+#painel{display:none}
+.info{color:#b9a98e;line-height:1.6}
+</style>
+</head>
+<body>
+<header>
+<h1>⚔ O MUNDO ⚔</h1>
+<p>Um universo de aventuras, escolhas e lendas.</p>
+</header>
+<main>
+<section id="inicio">
+<h2>Bem-vindo, aventureiro</h2>
+<p class="info" style="text-align:center">
+Escolha seu caminho para entrar no mundo.
+</p>
+<div class="card">
+<h2>🛡 Mestre</h2>
+<p class="info">Acesse o ambiente de administração da campanha.</p>
+<button onclick="entrar('Mestre')">Entrar como Mestre</button>
+</div>
+<div class="card">
+<h2>⚔ Jogador</h2>
+<p class="info">Acesse o ambiente de personagem e aventura.</p>
+<button onclick="entrar('Jogador')">Entrar como Jogador</button>
+</div>
+</section>
+<section id="painel">
+<h2 id="titulo"></h2>
+<div class="card">
+<h2>O Mundo está esperando.</h2>
+<p class="info">
+Este é o início do nosso servidor RPG.
+As fichas, inventários, combates e campanhas
+serão integrados nas próximas etapas.
+</p>
+<button onclick="voltar()">Voltar ao início</button>
+</div>
+</section>
+</main>
+<footer>
+Servidor RPG — O Mundo<br>
+Versão inicial 1.0
+</footer>
+<script>
+function entrar(tipo){
+ document.getElementById('inicio').style.display='none';
+ document.getElementById('painel').style.display='block';
+ document.getElementById('titulo').textContent='Painel do '+tipo;
+}
+function voltar(){
+ document.getElementById('painel').style.display='none';
+ document.getElementById('inicio').style.display='block';
+}
+</script>
+</body>
+</html>
